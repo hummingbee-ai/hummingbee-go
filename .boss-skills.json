@@ -26,8 +26,14 @@
     }
   },
   "verifyDefaults": {
+    "admission": {
+      "bot": { "admit": true, "merge": "auto" },
+      "fork": { "admit": false },
+      "human": { "admit": true, "merge": "auto" }
+    },
     "merge": {
-      "auto": [{ "level": "high" }, { "level": "moderate" }, { "level": "low" }]
+      "auto": [{ "level": "high" }, { "level": "moderate" }, { "level": "low" }],
+      "policy": "docs/merge-policy.md"
     }
   },
   "proofDefaults": {
