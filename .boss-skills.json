@@ -29,5 +29,9 @@
     "merge": {
       "auto": [{ "level": "high" }, { "level": "moderate" }, { "level": "low" }]
     }
+  },
+  "proofDefaults": {
+    "pages": "none",
+    "author": "none"
   }
 }
