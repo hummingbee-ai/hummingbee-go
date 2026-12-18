@@ -1,6 +1,8 @@
 {
   "env": {
     "CLAUDE_CODE_SUBAGENT_MODEL": "sonnet",
-    "CLAUDE_CODE_SUBAGENT_EFFORT": "high"
+    "CLAUDE_CODE_SUBAGENT_EFFORT": "high",
+    "ENABLE_PROMPT_CACHING_1H": "1",
+    "CLAUDE_CODE_SUBAGENT_PROMPT_CACHE_TTL": "5m"
   }
 }
