@@ -39,5 +39,12 @@
   "proofDefaults": {
     "pages": "none",
     "author": "none"
+  },
+  "models": {
+    "reviewMember": { "claude": "sonnet" },
+    "reviewCorrectness": { "claude": "sonnet" },
+    "reviewSecurity": { "claude": "sonnet" },
+    "reviewGuidelines": { "claude": "sonnet" },
+    "reviewVerifier": { "claude": "sonnet" }
   }
 }
